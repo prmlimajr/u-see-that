@@ -1,0 +1,53 @@
+{
+  "USEETHAT": {
+    "Botao": "Quem vê este token",
+    "Painel": {
+      "Titulo": "U See That? — Painel",
+      "Dica": "Abre o painel: regras da cena e prévia de cada personagem.",
+      "Abrir": "Abrir painel",
+      "VerComo": "Ver a cena como",
+      "Mestre": "Mestre (vê tudo)",
+      "Regras": "Tokens com regras nesta cena",
+      "SemRegras": "Nenhum token com regras. Clique com o botão direito em um token e use o botão do olho mágico.",
+      "SemAtores": "Nenhum personagem de jogador. Defina o personagem de cada usuário ou coloque os tokens deles na cena."
+    },
+    "Previa": {
+      "Faixa": "Vendo como {nome}",
+      "Sair": "Voltar à visão do mestre"
+    },
+    "Token": {
+      "Titulo": "Quem vê {nome}",
+      "Visibilidade": "Só alguns veem",
+      "VisibilidadeDica": "Você escolhe na tabela quem vê o token. Paredes, luz e alcance continuam valendo.",
+      "Aparencias": "Aparências diferentes",
+      "AparenciasDica": "Cada personagem vê a aparência escolhida na tabela. Deixe o nome ou a imagem em branco para manter o original.",
+      "Personagem": "Personagem",
+      "Percebe": "Vê?",
+      "Ve": "Vê como",
+      "Demais": "Os demais",
+      "IgualDemais": "Igual aos demais",
+      "FormaVerdadeira": "Forma verdadeira",
+      "NovaAparencia": "Nova aparência",
+      "NomeMostrado": "Nome mostrado",
+      "Imagem": "Imagem",
+      "EscolherImagem": "Escolher imagem",
+      "Escala": "Escala",
+      "Cor": "Tom",
+      "ExcluirAparencia": "Excluir aparência",
+      "Vendo": "Vê",
+      "NaoVendo": "Não vê",
+      "SalvarAtor": "Usar em novos tokens deste ator",
+      "SalvoAtor": "Os próximos tokens de {nome} já virão com estas regras."
+    },
+    "Config": {
+      "Combate": {
+        "Nome": "Esconder do rastreador de combate",
+        "Dica": "Quem não percebe um token também não o vê na lista de turnos."
+      },
+      "Morph": {
+        "Nome": "Duração da transformação (segundos)",
+        "Dica": "Quanto dura o efeito de morph quando você muda a aparência de um token. Zero troca na hora."
+      }
+    }
+  }
+}

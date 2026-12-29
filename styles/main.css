@@ -1,0 +1,76 @@
+/* U See That? — mesma linguagem visual dos outros módulos: fundo escuro quente e dourado. */
+.ust, #ust-faixa {
+	--ust-fundo: #15110c;
+	--ust-card: #1d1812;
+	--ust-card-2: #2a231a;
+	--ust-borda: rgba(196, 160, 98, 0.24);
+	--ust-ouro: #e2bd72;
+	--ust-texto: #f1e8d6;
+	--ust-suave: rgba(241, 232, 214, 0.7);
+}
+.ust { min-width: 440px; min-height: 260px; background: var(--ust-fundo); border: 1px solid var(--ust-borda); color: var(--ust-texto); }
+.ust .window-header { background: var(--ust-card); border-bottom: 1px solid var(--ust-borda); color: var(--ust-texto); }
+.ust .window-content { padding: 0; background: transparent; color: var(--ust-texto); overflow: auto; }
+.ust-corpo { display: flex; flex-direction: column; gap: 10px; padding: 12px; }
+.ust-cartao { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; background: var(--ust-card); border: 1px solid var(--ust-borda); border-radius: 8px; }
+.ust-cartao.ligado { border-color: rgba(214, 178, 110, 0.55); }
+.ust-cartao h2 { margin: 0; padding: 0; border: none; color: var(--ust-ouro); font-size: 16px; line-height: 1.2; }
+.ust-dica { margin: 0; color: var(--ust-suave); font-size: 13px; line-height: 1.4; }
+
+/* Controles */
+.ust .ust-botao, #ust-faixa .ust-botao {
+	display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: 0 0 auto;
+	width: auto; min-width: 30px; height: 30px; min-height: 0; margin: 0; padding: 0 9px;
+	background: var(--ust-card-2); border: 1px solid var(--ust-borda); border-radius: 6px; box-shadow: none;
+	color: var(--ust-texto); font-size: 13px; line-height: 1; white-space: nowrap; cursor: pointer;
+}
+.ust-botao i { margin: 0; }
+.ust .ust-botao:hover, #ust-faixa .ust-botao:hover { border-color: var(--ust-ouro); color: var(--ust-ouro); }
+.ust .ust-botao.perigo:hover { border-color: #e07560; color: #f08c78; }
+.ust :is(button, input, select):focus-visible, #ust-faixa button:focus-visible { outline: 2px solid var(--ust-ouro); outline-offset: 1px; }
+.ust :is(input[type="text"], input[type="number"], select) { width: 100%; height: 28px; margin: 0; padding: 0 7px; background: #100d09; border: 1px solid var(--ust-borda); border-radius: 5px; color: var(--ust-texto); font-size: 13px; }
+.ust select option { background: #100d09; color: var(--ust-texto); }
+.ust input[type="color"] { width: 100%; height: 28px; margin: 0; padding: 2px; background: #100d09; border: 1px solid var(--ust-borda); border-radius: 5px; }
+
+.ust-chave { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.ust-cartao > .ust-chave { color: var(--ust-ouro); font-size: 16px; font-weight: 600; }
+.ust-chave input[role="switch"] { appearance: none; position: relative; width: 34px; height: 18px; border: 1px solid var(--ust-borda); border-radius: 9px; background: #100d09; cursor: pointer; }
+.ust-chave input[role="switch"]::before { content: ""; position: absolute; inset: 2px auto auto 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--ust-suave); transition: transform 0.15s; }
+.ust-chave input[role="switch"]::after { content: none; }
+.ust-chave input[role="switch"]:checked { background: var(--ust-ouro); }
+.ust-chave input[role="switch"]:checked::before { transform: translateX(16px); background: #1d1509; }
+
+
+.ust .ust-olho { min-width: 104px; justify-content: flex-start; color: var(--ust-suave); }
+.ust .ust-olho i { width: 18px; }
+.ust .ust-olho.ve { border-color: rgba(156, 204, 135, 0.6); color: #9ccc87; }
+
+/* Aparências */
+.ust-mini { flex: 0 0 auto; width: 30px; height: 30px; border: none; border-radius: 4px; object-fit: contain; }
+.ust-aparencia { display: flex; align-items: flex-start; gap: 10px; width: 100%; padding: 8px; background: rgba(0, 0, 0, 0.22); border-radius: 6px; }
+.ust .ust-retrato { flex: 0 0 76px; width: 76px; height: 76px; min-height: 0; margin: 0; padding: 3px; background: #100d09; border: 1px solid var(--ust-borda); border-radius: 6px; cursor: pointer; }
+.ust .ust-retrato:hover { border-color: var(--ust-ouro); }
+.ust-retrato .ust-mini { width: 100%; height: 100%; }
+.ust-campos { display: grid; flex: 1 1 auto; grid-template-columns: 1fr 1fr; gap: 6px 8px; min-width: 0; }
+.ust-campos label { display: flex; align-items: center; gap: 8px; min-width: 0; font-size: 13px; }
+.ust-campos .largo { grid-column: 1 / -1; white-space: nowrap; }
+
+/* Tabelas */
+.ust-tabela { width: 100%; margin: 0; background: none; border: none; border-collapse: collapse; color: inherit; font-size: 14px; }
+.ust-tabela :is(thead, tbody, tr) { background: none; border: none; color: inherit; }
+.ust-tabela th { padding: 4px 6px; border-bottom: 1px solid var(--ust-borda); color: var(--ust-suave); font-size: 13px; font-weight: 600; text-align: left; }
+.ust-tabela td { padding: 5px 6px; border-bottom: 1px solid rgba(196, 160, 98, 0.1); text-align: left; vertical-align: middle; }
+.ust-tabela tr:last-child td { border-bottom: none; }
+.ust-demais td:first-child { color: var(--ust-suave); font-style: italic; }
+.ust-nome { display: flex; align-items: center; gap: 8px; }
+
+/* Painel */
+.ust-previa label { display: flex; align-items: center; gap: 10px; width: 100%; }
+.ust-previa strong { flex: 0 0 auto; color: var(--ust-ouro); }
+.ust-linha { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; width: 100%; font-size: 13px; }
+.ust .ust-link { display: flex; flex: 1 1 150px; align-items: center; justify-content: flex-start; gap: 8px; height: auto; min-height: 0; margin: 0; padding: 3px; background: none; border: none; box-shadow: none; color: var(--ust-texto); font-size: 14px; text-align: left; cursor: pointer; }
+.ust .ust-link:hover { color: var(--ust-ouro); }
+.ust-rodape { display: flex; flex-wrap: wrap; gap: 6px; }
+
+#ust-faixa { position: fixed; z-index: 9999; top: 64px; left: 50%; display: flex; align-items: center; gap: 10px; padding: 6px 8px 6px 14px; transform: translateX(-50%); background: var(--ust-fundo); border: 1px solid var(--ust-ouro); border-radius: 8px; color: var(--ust-texto); font-size: 14px; }
+#ust-faixa > i { color: var(--ust-ouro); }

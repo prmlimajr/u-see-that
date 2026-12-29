@@ -1,0 +1,53 @@
+{
+  "USEETHAT": {
+    "Botao": "Who sees this token",
+    "Painel": {
+      "Titulo": "U See That? — Panel",
+      "Dica": "Opens the panel: scene rules and a preview for each character.",
+      "Abrir": "Open panel",
+      "VerComo": "See the scene as",
+      "Mestre": "Gamemaster (sees everything)",
+      "Regras": "Tokens with rules in this scene",
+      "SemRegras": "No tokens with rules. Right-click a token and use the magic eye button.",
+      "SemAtores": "No player characters. Assign a character to each user or place their tokens in the scene."
+    },
+    "Previa": {
+      "Faixa": "Seeing as {nome}",
+      "Sair": "Back to GM view"
+    },
+    "Token": {
+      "Titulo": "Who sees {nome}",
+      "Visibilidade": "Only some can see it",
+      "VisibilidadeDica": "You choose in the table who sees the token. Walls, light and range still apply.",
+      "Aparencias": "Different appearances",
+      "AparenciasDica": "Each character sees the appearance chosen in the table. Leave name or image blank to keep the original.",
+      "Personagem": "Character",
+      "Percebe": "Sees it?",
+      "Ve": "Sees it as",
+      "Demais": "Everyone else",
+      "IgualDemais": "Same as everyone else",
+      "FormaVerdadeira": "True form",
+      "NovaAparencia": "New appearance",
+      "NomeMostrado": "Displayed name",
+      "Imagem": "Image",
+      "EscolherImagem": "Choose image",
+      "Escala": "Scale",
+      "Cor": "Tint",
+      "ExcluirAparencia": "Delete appearance",
+      "Vendo": "Sees it",
+      "NaoVendo": "Does not",
+      "SalvarAtor": "Use for new tokens of this actor",
+      "SalvoAtor": "New tokens of {nome} will come with these rules."
+    },
+    "Config": {
+      "Combate": {
+        "Nome": "Hide from the combat tracker",
+        "Dica": "Whoever cannot perceive a token does not see it in the turn list either."
+      },
+      "Morph": {
+        "Nome": "Transformation length (seconds)",
+        "Dica": "How long the morph effect lasts when you change a token's appearance. Zero switches instantly."
+      }
+    }
+  }
+}
